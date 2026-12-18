@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cost - BNBuilders | Harlow Yard (sample data)</title>
+<script>
+(function () {
+  var theme = 'light';
+  try { var s = localStorage.getItem('bnb-theme'); if (s === 'light' || s === 'dark') theme = s; } catch (e) {}
+  var r = document.documentElement;
+  r.setAttribute('data-theme', theme); r.setAttribute('data-bs-theme', theme); r.style.colorScheme = theme;
+})();
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" id="css-current" href="../current.css" media="all">
+<link rel="stylesheet" id="css-refined" href="../refined.css" media="not all">
+<link rel="stylesheet" id="css-reimagined" href="../reimagined.css" media="not all">
+<link rel="stylesheet" id="css-rx" href="../rx/schedule.css" media="not all">
+<link rel="stylesheet" id="css-rx-cost" href="../rx/cost.css" media="not all">
+<link rel="stylesheet" href="../switch.css">
+</head>
+<body data-page="cost">
+<div id="app"><div class="ce" id="cost"></div></div>
+<div id="rxApp" hidden></div>
+<script src="../data.js"></script>
+<script src="../derive.js"></script>
+<script src="../portal.js"></script>
+<script src="../cost.js"></script>
+<script src="../rx/cost.js"></script>
+</body>
+</html>
